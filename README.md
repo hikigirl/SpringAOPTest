@@ -27,12 +27,15 @@
 #### 파일, 패키지
 
 ##### src/main/java - Controller
-- com.test.file.controller
-  - `FileController.java`
+- com.test.aop.controller
+  - `MemoController.java`
+- com.test.aop.service
+  - `MemoService.java`
+- com.test.aop.aspect
+  - `Logger.java`
 
 ##### src/main/webapp - View
 - WEB-INF/views
-  - `ex01.jsp`: 폼
-  - `ex01ok.jsp`: 완료&다운로드
-  - `ex02.jsp`: 폼(다중파일)
-  - `ex02ok.jsp`: 완료&다운로드(다중파일)
+  - `list.jsp`
+  - `add.jsp`
+  - `view.jsp`
